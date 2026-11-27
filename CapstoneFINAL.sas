@@ -52,7 +52,7 @@ IF HUQ071=7 OR HUQ071=9 THEN DELETE;
 GenHealth =HUQ010;
 RoutineCare = HUQ030;
 TimesCarePY = HUQ051;
-HowlongCareVisit = HUD061;
+HowlongCareVisit = HUD062;
 HospitalStayPY = HUQ071;
 MentalHealthVisitPY = HUQ090;
 drop HUQ010 HUQ030 HUQ051 HUD062 HUQ071 HUQ090;
